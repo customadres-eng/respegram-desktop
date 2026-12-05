@@ -1,0 +1,15 @@
+// This is a list of your own shortcuts for RespeGram Desktop
+// You can see full list of commands in the 'shortcuts-default.json' file
+// Place a null value instead of a command string to switch the shortcut off
+// You can also edit them in Settings > Chat Settings > Keyboard Shortcuts.
+
+[
+    // {
+    //     "command": "close_respegram",
+    //     "keys": "ctrl+f4"
+    // },
+    // {
+    //     "command": "quit_respegram",
+    //     "keys": "ctrl+q"
+    // }
+]

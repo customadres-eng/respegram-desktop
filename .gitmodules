@@ -1,0 +1,114 @@
+[submodule "Telegram/ThirdParty/GSL"]
+	path = RespeGram/ThirdParty/GSL
+	url = https://github.com/Microsoft/GSL.git
+[submodule "Telegram/ThirdParty/xxHash"]
+	path = RespeGram/ThirdParty/xxHash
+	url = https://github.com/Cyan4973/xxHash.git
+[submodule "Telegram/ThirdParty/lz4"]
+	path = RespeGram/ThirdParty/lz4
+	url = https://github.com/lz4/lz4.git
+[submodule "Telegram/lib_crl"]
+	path = RespeGram/lib_crl
+	url = https://github.com/desktop-app/lib_crl.git
+[submodule "Telegram/lib_rpl"]
+	path = RespeGram/lib_rpl
+	url = https://github.com/desktop-app/lib_rpl.git
+[submodule "Telegram/lib_base"]
+	path = RespeGram/lib_base
+	url = https://github.com/desktop-app/lib_base.git
+[submodule "Telegram/codegen"]
+	path = RespeGram/codegen
+	url = https://github.com/desktop-app/codegen.git
+[submodule "Telegram/lib_ui"]
+	path = RespeGram/lib_ui
+	url = https://github.com/serrov3061/lib_ui.git
+[submodule "Telegram/lib_lottie"]
+	path = RespeGram/lib_lottie
+	url = https://github.com/desktop-app/lib_lottie.git
+[submodule "Telegram/lib_tl"]
+	path = RespeGram/lib_tl
+	url = https://github.com/desktop-app/lib_tl.git
+[submodule "Telegram/lib_spellcheck"]
+	path = RespeGram/lib_spellcheck
+	url = https://github.com/desktop-app/lib_spellcheck
+[submodule "Telegram/lib_storage"]
+	path = RespeGram/lib_storage
+	url = https://github.com/desktop-app/lib_storage.git
+[submodule "cmake"]
+	path = cmake
+	url = https://github.com/desktop-app/cmake_helpers.git
+[submodule "Telegram/ThirdParty/expected"]
+	path = RespeGram/ThirdParty/expected
+	url = https://github.com/TartanLlama/expected
+[submodule "Telegram/ThirdParty/QR"]
+	path = RespeGram/ThirdParty/QR
+	url = https://github.com/nayuki/QR-Code-generator
+[submodule "Telegram/lib_qr"]
+	path = RespeGram/lib_qr
+	url = https://github.com/desktop-app/lib_qr.git
+[submodule "Telegram/ThirdParty/hunspell"]
+	path = RespeGram/ThirdParty/hunspell
+	url = https://github.com/hunspell/hunspell
+[submodule "Telegram/ThirdParty/range-v3"]
+	path = RespeGram/ThirdParty/range-v3
+	url = https://github.com/ericniebler/range-v3.git
+[submodule "Telegram/ThirdParty/nimf"]
+	path = RespeGram/ThirdParty/nimf
+	url = https://github.com/hamonikr/nimf.git
+[submodule "Telegram/ThirdParty/hime"]
+	path = RespeGram/ThirdParty/hime
+	url = https://github.com/hime-ime/hime.git
+[submodule "Telegram/ThirdParty/fcitx5-qt"]
+	path = RespeGram/ThirdParty/fcitx5-qt
+	url = https://github.com/fcitx/fcitx5-qt.git
+[submodule "Telegram/lib_webrtc"]
+	path = RespeGram/lib_webrtc
+	url = https://github.com/desktop-app/lib_webrtc.git
+[submodule "Telegram/ThirdParty/tgcalls"]
+	path = RespeGram/ThirdParty/tgcalls
+	url = https://github.com/TelegramMessenger/tgcalls.git
+[submodule "Telegram/lib_webview"]
+	path = RespeGram/lib_webview
+	url = https://github.com/serrov3061/lib_webview.git
+[submodule "Telegram/ThirdParty/kimageformats"]
+	path = RespeGram/ThirdParty/kimageformats
+	url = https://github.com/KDE/kimageformats.git
+[submodule "Telegram/ThirdParty/kcoreaddons"]
+	path = RespeGram/ThirdParty/kcoreaddons
+	url = https://github.com/KDE/kcoreaddons.git
+[submodule "Telegram/ThirdParty/cld3"]
+	path = RespeGram/ThirdParty/cld3
+	url = https://github.com/google/cld3.git
+[submodule "Telegram/ThirdParty/libprisma"]
+	path = RespeGram/ThirdParty/libprisma
+	url = https://github.com/desktop-app/libprisma.git
+[submodule "Telegram/ThirdParty/xdg-desktop-portal"]
+	path = RespeGram/ThirdParty/xdg-desktop-portal
+	url = https://github.com/flatpak/xdg-desktop-portal.git
+[submodule "Telegram/lib_translate"]
+	path = RespeGram/lib_translate
+	url = https://github.com/desktop-app/lib_translate
+[submodule "Telegram/ThirdParty/cmark-gfm"]
+	path = RespeGram/ThirdParty/cmark-gfm
+	url = https://github.com/desktop-app/cmark-gfm.git
+[submodule "Telegram/ThirdParty/MicroTeX"]
+	path = RespeGram/ThirdParty/MicroTeX
+	url = https://github.com/desktop-app/MicroTeX.git
+[submodule "Telegram/ThirdParty/TooManyCooks"]
+	path = RespeGram/ThirdParty/TooManyCooks
+	url = https://github.com/tzcnt/TooManyCooks.git
+[submodule "Telegram/ThirdParty/libcbor"]
+	path = RespeGram/ThirdParty/libcbor
+	url = https://github.com/PJK/libcbor.git
+[submodule "Telegram/ThirdParty/libfido2"]
+	path = RespeGram/ThirdParty/libfido2
+	url = https://github.com/Yubico/libfido2.git
+[submodule "Telegram/ThirdParty/zxcvbn"]
+	path = RespeGram/ThirdParty/zxcvbn
+	url = https://github.com/tsyrogit/zxcvbn-c.git
+[submodule "Telegram/ThirdParty/twidget"]
+	path = RespeGram/ThirdParty/twidget
+	url = https://github.com/TelegramMessenger/twidget.git
+[submodule "Telegram/ThirdParty/widget-sandbox"]
+	path = RespeGram/ThirdParty/widget-sandbox
+	url = https://github.com/TelegramMessenger/widget-sandbox.git
