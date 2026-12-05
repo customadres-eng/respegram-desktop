@@ -1,0 +1,22 @@
+[Desktop Entry]
+Name=RespeGram
+Comment=New era of messaging
+TryExec=RespeGram
+Exec=RespeGram -- %U
+Icon=org.respegram.desktop
+Terminal=false
+StartupWMClass=RespeGramDesktop
+Type=Application
+Categories=Chat;Network;InstantMessaging;Qt;
+MimeType=x-scheme-handler/sg;x-scheme-handler/tonsite;
+Keywords=tg;chat;im;messaging;messenger;sms;tdesktop;
+Actions=quit;
+DBusActivatable=true
+SingleMainWindow=true
+X-GNOME-UsesNotifications=true
+X-GNOME-SingleWindow=true
+
+[Desktop Action quit]
+Exec=RespeGram -quit
+Name=Quit RespeGram
+Icon=application-exit

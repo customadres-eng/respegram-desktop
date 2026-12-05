@@ -1,0 +1,125 @@
+{
+ "file": "C:\\Users\\user\\Desktop\\StaticGram.exe",
+ "size": 276135936,
+ "machine": "0x8664",
+ "subsystem": 2,
+ "timestamp_utc": "2026-11-16T01:11:29+00:00",
+ "image_base": "0x140000000",
+ "entry_point": "0x7520140",
+ "sections": [
+  {
+   "name": ".text",
+   "virtual_size": 127335102,
+   "raw_size": 127335424,
+   "raw_ptr": 1024,
+   "characteristics": "0x60000020"
+  },
+  {
+   "name": ".rdata",
+   "virtual_size": 64222524,
+   "raw_size": 64222720,
+   "raw_ptr": 127336448,
+   "characteristics": "0x40000040"
+  },
+  {
+   "name": ".data",
+   "virtual_size": 83024556,
+   "raw_size": 77371904,
+   "raw_ptr": 191559168,
+   "characteristics": "0xc0000040"
+  },
+  {
+   "name": ".pdata",
+   "virtual_size": 5343312,
+   "raw_size": 5343744,
+   "raw_ptr": 268931072,
+   "characteristics": "0x40000040"
+  },
+  {
+   "name": ".qtmimed",
+   "virtual_size": 46240,
+   "raw_size": 46592,
+   "raw_ptr": 274274816,
+   "characteristics": "0x50000040"
+  },
+  {
+   "name": "_RDATA",
+   "virtual_size": 1024,
+   "raw_size": 1024,
+   "raw_ptr": 274321408,
+   "characteristics": "0x40000040"
+  },
+  {
+   "name": ".fptable",
+   "virtual_size": 256,
+   "raw_size": 512,
+   "raw_ptr": 274322432,
+   "characteristics": "0xc0000040"
+  },
+  {
+   "name": ".rsrc",
+   "virtual_size": 117504,
+   "raw_size": 117760,
+   "raw_ptr": 274322944,
+   "characteristics": "0x40000040"
+  },
+  {
+   "name": ".reloc",
+   "virtual_size": 1695116,
+   "raw_size": 1695232,
+   "raw_ptr": 274440704,
+   "characteristics": "0x42000040"
+  }
+ ],
+ "imports": {
+  "kernel32.dll": 8,
+  "KERNEL32.dll": 294,
+  "ntdll.dll": 6
+ },
+ "delay_imports": {
+  "SETUPAPI.dll": 10,
+  "HID.DLL": 6,
+  "icu.dll": 42,
+  "Secur32.dll": 14,
+  "ncrypt.dll": 8,
+  "api-ms-win-core-winrt-l1-1-0.dll": 3,
+  "api-ms-win-core-winrt-string-l1-1-0.dll": 6,
+  "api-ms-win-core-winrt-error-l1-1-0.dll": 2,
+  "WINMM.dll": 23,
+  "IMM32.dll": 11,
+  "USER32.dll": 199,
+  "GDI32.dll": 49,
+  "COMDLG32.dll": 2,
+  "SHELL32.dll": 24,
+  "ole32.dll": 30,
+  "OLEAUT32.dll": 7,
+  "SHLWAPI.dll": 2,
+  "IPHLPAPI.DLL": 5,
+  "gdiplus.dll": 14,
+  "NETAPI32.dll": 2,
+  "MPR.dll": 1,
+  "USERENV.dll": 1,
+  "VERSION.dll": 3,
+  "dwmapi.dll": 7,
+  "UxTheme.dll": 2,
+  "WTSAPI32.dll": 4,
+  "CRYPT32.dll": 17,
+  "PROPSYS.dll": 3,
+  "bcrypt.dll": 7,
+  "ADVAPI32.dll": 55,
+  "WS2_32.dll": 56,
+  "AVRT.dll": 2,
+  "AUTHZ.dll": 6,
+  "DWrite.dll": 1,
+  "UIAutomationCore.DLL": 1,
+  "WINHTTP.dll": 5
+ },
+ "version_info": {
+  "CompanyName": "StaticGram",
+  "FileDescription": "StaticGram",
+  "FileVersion": "7.4.4.0",
+  "LegalCopyright": "Copyright (C) 2014-2026",
+  "ProductName": "StaticGram",
+  "ProductVersion": "7.4.4.0"
+ }
+}

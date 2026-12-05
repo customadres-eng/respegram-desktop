@@ -1,0 +1,6 @@
+CompanyName = StaticGram
+FileDescription = StaticGram
+FileVersion = 7.4.4.0
+LegalCopyright = Copyright (C) 2014-2026
+ProductName = StaticGram
+ProductVersion = 7.4.4.0

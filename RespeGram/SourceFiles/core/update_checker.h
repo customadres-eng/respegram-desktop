@@ -1,0 +1,80 @@
+/*
+This file is part of RespeGram Desktop,
+the official desktop application for the RespeGram messaging service.
+
+For license and copyright information please follow this link:
+https://github.com/respegramdesktop/tdesktop/blob/master/LEGAL
+*/
+#pragma once
+
+#include "mtproto/dedicated_file_loader.h"
+
+namespace Main {
+class Session;
+} // namespace Main
+
+namespace Core {
+
+bool UpdaterDisabled();
+void SetUpdaterDisabledAtStartup();
+
+// RespeGram: a mandatory release announced by our update feed, it blocks
+// the app with the "update RespeGram" box (see respegram/sg_update.h).
+struct ForcedUpdate {
+	int version = 0; // AppVersion of the release that gets installed.
+	QString versionName;
+
+	explicit operator bool() const {
+		return version > 0;
+	}
+	friend inline bool operator==(
+		const ForcedUpdate &,
+		const ForcedUpdate &) = default;
+};
+[[nodiscard]] rpl::producer<ForcedUpdate> ForcedUpdateValue();
+
+// False when this build can't replace its own files (an AppImage): the
+// user downloads the new version from UpdateManualDownloadUrl() instead.
+[[nodiscard]] bool UpdateSelfInstallAvailable();
+[[nodiscard]] QString UpdateManualDownloadUrl();
+
+class Updater;
+
+class UpdateChecker {
+public:
+	enum class State {
+		None,
+		Download,
+		Ready,
+	};
+	using Progress = MTP::AbstractDedicatedLoader::Progress;
+
+	UpdateChecker();
+
+	rpl::producer<> checking() const;
+	rpl::producer<> isLatest() const;
+	rpl::producer<Progress> progress() const;
+	rpl::producer<> failed() const;
+	rpl::producer<> ready() const;
+
+	void start(bool forceWait = false);
+	void stop();
+	void test();
+
+	void setMtproto(base::weak_ptr<Main::Session> session);
+
+	State state() const;
+	int already() const;
+	int size() const;
+	bool percent() const;
+
+private:
+	const std::shared_ptr<Updater> _updater;
+
+};
+
+bool checkReadyUpdate();
+void UpdateApplication();
+QString countAlphaVersionSignature(uint64 version);
+
+} // namespace Core
