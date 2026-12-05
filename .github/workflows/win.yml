@@ -50,6 +50,36 @@ jobs:
         run: |
           python "$TBUILD/$REPO_NAME/scripts/rebrand_submodules.py"
 
+      - name: Restore upstream dependency URLs.
+        shell: bash
+        run: |
+          cd "$TBUILD/$REPO_NAME"
+          python - <<'PY'
+          import os
+          pairs = [("respegramdesktop", "telegramdesktop"), ("RespeGramMessenger", "TelegramMessenger")]
+          exts = (".py", ".txt", ".cmake", ".md", ".yml", ".yaml", ".json", ".sh", ".bat", ".cmd", ".gitmodules", ".inc", ".in")
+          skip = {".git", "node_modules"}
+          changed = 0
+          for root, dirs, files in os.walk("."):
+              dirs[:] = [d for d in dirs if d not in skip]
+              for fn in files:
+                  if not fn.endswith(exts):
+                      continue
+                  p = os.path.join(root, fn)
+                  try:
+                      s = open(p, "r", encoding="utf-8", errors="surrogateescape").read()
+                  except Exception:
+                      continue
+                  o = s
+                  for a, b in pairs:
+                      s = s.replace(a, b)
+                  if s != o:
+                      with open(p, "w", encoding="utf-8", errors="surrogateescape", newline="") as f:
+                          f.write(s)
+                      changed += 1
+          print("restored upstream URLs in", changed, "files")
+          PY
+
       - name: First set up.
         shell: bash
         run: |
