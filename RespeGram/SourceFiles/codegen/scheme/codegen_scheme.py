@@ -57,6 +57,7 @@ generate({
     'messageReplies#81834865',
     'userFull#b90c2afd',
     'messages.acceptUrlAuth#18dd4e92',
+    'walletTransactionPeerRespeGramGift#f4729499',
     'gramwallet.balance#08f07d41',
     'gramwallet.result#ff0a2275',
     'sgcard.sticker#ae3e8045',
